@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Caso destacado sobre refactor y evolución de un Design System Web."
+    />
+    <title>Design System Web | Catherine Reyes</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/case-design-system.css" />
+  </head>
+  <body class="case-page ds-page">
+    <a class="skip-link" href="#main-content">Saltar al contenido</a>
+
+    <header class="site-header case-header" id="top">
+      <div class="container site-header__content">
+        <a class="case-back-link" href="./index.html#proyectos" aria-label="Volver a proyectos">
+          <span>Volver</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Navegación principal">
+          <ul class="site-nav__list">
+            <li><a class="site-nav__link" href="./index.html#sobre-mi">Sobre mi</a></li>
+            <li><a class="site-nav__link" href="./index.html#capacidades">Capacidades</a></li>
+            <li><a class="site-nav__link" href="./index.html#proyectos">Proyectos</a></li>
+            <li><a class="site-nav__link" href="./index.html#trayectoria">Mi trayectoria</a></li>
+            <li><a class="site-nav__link" href="./index.html#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Abrir menu"
+          aria-controls="mobile-menu"
+          aria-expanded="false"
+        >
+          <svg
+            class="menu-toggle__icon"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <path d="M3 6H21" />
+            <path d="M3 12H21" />
+            <path d="M3 18H21" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="mobile-menu-overlay" data-menu-close></div>
+
+    <aside class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <div class="mobile-menu__header">
+        <span class="mobile-menu__title">Menu</span>
+        <button class="mobile-menu__close" type="button" aria-label="Cerrar menu" data-menu-close>
+          <svg
+            class="mobile-menu__close-icon"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <path d="M6 6L18 18" />
+            <path d="M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+
+      <nav class="mobile-menu__nav" aria-label="Navegación mobile">
+        <ul class="mobile-menu__list">
+          <li><a class="mobile-menu__link" href="./index.html#sobre-mi">Sobre mi</a></li>
+          <li><a class="mobile-menu__link" href="./index.html#capacidades">Capacidades</a></li>
+          <li><a class="mobile-menu__link" href="./index.html#proyectos">Proyectos</a></li>
+          <li><a class="mobile-menu__link" href="./index.html#trayectoria">Mi trayectoria</a></li>
+          <li><a class="mobile-menu__link" href="./index.html#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main id="main-content">
+      <section class="ds-presentation" aria-labelledby="ds-title">
+        <div class="ds-presentation__content">
+          <h1 class="ds-presentation__title" id="ds-title">Design System</h1>
+          <p class="ds-presentation__tag">Refactor</p>
+          <img
+            class="ds-presentation__image"
+            src="./Design%20system/1.png"
+            alt="Archivo de Design System en Figma presentado sobre una laptop"
+          />
+        </div>
+      </section>
+
+      <section class="ds-challenge" aria-labelledby="ds-challenge-title">
+        <div class="container container--wide ds-challenge__inner">
+          <p class="ds-challenge__lead">
+            El Design System existente presentaba
+            <strong>limitaciones que dificultaban su uso cotidiano.</strong> Los componentes no
+            estaban preparados para escalar, no aprovechaban las capacidades de Figma y el sistema
+            carecía de <strong>documentación y criterios compartidos.</strong>
+          </p>
+
+          <div class="ds-challenge__content">
+            <div class="ds-challenge__notes">
+              <article class="ds-challenge-note">
+                <h2 class="ds-challenge-note__title" id="ds-challenge-title">Objetivo</h2>
+                <p class="ds-challenge-note__text">
+                  El objetivo fue refactorizar el Design System desde una mirada estratégica,
+                  participando activamente en su reconstrucción y, al mismo tiempo, acompañando al
+                  equipo en la adopción de buenas prácticas para asegurar su sostenibilidad en el
+                  tiempo.
+                </p>
+              </article>
+
+              <article class="ds-challenge-note">
+                <h2 class="ds-challenge-note__title">Desafío</h2>
+                <p class="ds-challenge-note__text">
+                  La falta de estructura generaba inconsistencias en diseño, retrabajo y
+                  dependencias constantes dentro del equipo. El sistema funcionaba más como una
+                  librería visual que como una herramienta operativa real.
+                </p>
+              </article>
+            </div>
+
+            <figure class="ds-challenge__figure">
+              <img
+                class="ds-challenge__image"
+                src="./Design%20system/2.png"
+                alt="Componentes del Design System antes del refactor"
+              />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="ds-refactor" aria-labelledby="ds-refactor-title">
+        <div class="ds-refactor__inner">
+          <div class="container ds-refactor__header">
+            <h2 class="ds-refactor__title" id="ds-refactor-title">Refactor de componentes</h2>
+            <p class="ds-refactor__description">
+              Se reorganizaron y refactorizaron los componentes aplicando auto layout, variantes y
+              propiedades reutilizables, permitiendo un uso más flexible y consistente. Al mismo
+              tiempo, se optimizaron estilos y se incorporaron patrones que facilitan el
+              mantenimiento del sistema a largo plazo.
+            </p>
+          </div>
+
+          <figure class="ds-refactor__figure">
+            <img
+              class="ds-refactor__image"
+              src="./Design%20system/3.png"
+              alt="Componentes refactorizados del Design System con propiedades reutilizables"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <section class="ds-details" aria-labelledby="ds-details-title">
+        <div class="container container--wide ds-details__grid">
+          <article class="ds-detail">
+            <div class="ds-detail__copy">
+              <h2 class="ds-detail__title" id="ds-details-title">Estilos y base visual</h2>
+              <p class="ds-detail__text">
+                Se optimizaron estilos y tokens para reforzar la consistencia visual y facilitar
+                el mantenimiento del sistema a medida que el producto evoluciona.
+              </p>
+            </div>
+            <img
+              class="ds-detail__image"
+              src="./Design%20system/5.png"
+              alt="Tokens de color y estilos tipográficos del Design System"
+            />
+          </article>
+
+          <article class="ds-detail">
+            <div class="ds-detail__copy">
+              <h2 class="ds-detail__title">Replaces y eficiencia</h2>
+              <p class="ds-detail__text">
+                El uso de replaces permitió acelerar el diseño de pantallas, reducir duplicaciones
+                y mejorar la reutilización de componentes existentes.
+              </p>
+            </div>
+            <img
+              class="ds-detail__image"
+              src="./Design%20system/4.png"
+              alt="Replaces y variantes reutilizables del Design System"
+            />
+          </article>
+        </div>
+      </section>
+
+      <section class="ds-documentation" aria-labelledby="ds-documentation-title">
+        <div class="container container--wide ds-documentation__inner">
+          <div class="ds-documentation__copy">
+            <h2 class="ds-documentation__title" id="ds-documentation-title">Documentación</h2>
+            <p class="ds-documentation__text">
+              El sistema se acompañó con una documentación clara y estructurada, pensada para
+              alinear criterios, facilitar la adopción del Design System y reducir dependencias
+              dentro del equipo. Cada componente cuenta con lineamientos de uso, variantes y
+              consideraciones clave para diseño y desarrollo.
+            </p>
+          </div>
+
+          <img
+            class="ds-documentation__image"
+            src="./Design%20system/trio.png"
+            alt="Documentación del Design System con ejemplos de componentes y criterios de uso"
+          />
+        </div>
+      </section>
+
+      <section class="ds-dev" aria-labelledby="ds-dev-title">
+        <div class="container container--wide ds-dev__inner">
+          <div class="ds-dev__copy">
+            <h2 class="ds-dev__title" id="ds-dev-title">UX + DEV</h2>
+            <p class="ds-dev__text">
+              El trabajo se realizó en conjunto con el equipo de desarrollo, brindando soporte en
+              la implementación de los componentes en Storybook y asegurando coherencia entre
+              diseño y código.
+            </p>
+          </div>
+
+          <img
+            class="ds-dev__image"
+            src="./Design%20system/11.png"
+            alt="Icono de Storybook"
+          />
+        </div>
+      </section>
+
+      <section class="ds-final-visual" aria-label="Resumen visual del Design System">
+        <div class="ds-final-visual__inner">
+          <img
+            class="ds-final-visual__image"
+            src="./Design%20system/9.png"
+            alt="Resumen visual del Design System"
+          />
+        </div>
+      </section>
+
+      <section class="ds-result" aria-labelledby="ds-result-title">
+        <div class="container container--wide ds-result__inner">
+          <div class="ds-result__copy">
+            <h2 class="ds-result__title" id="ds-result-title">Resultado</h2>
+            <p class="ds-result__text">
+              El Design System evolucionó hacia una herramienta más escalable, consistente y fácil
+              de mantener, fortaleciendo la autonomía del equipo de diseño y mejorando la
+              colaboración con desarrollo. Más que un refactor visual, este proyecto consolidó una
+              base común para diseñar y construir productos de forma más alineada y sostenible en
+              el tiempo.
+            </p>
+          </div>
+
+          <img
+            class="ds-result__image"
+            src="./Design%20system/10.png"
+            alt="Design System documentado y organizado en Figma"
+          />
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer" id="contacto" aria-labelledby="footer-title">
+      <div class="container site-footer__content">
+        <div class="site-footer__intro"></div>
+
+        <address class="contact-grid">
+          <div class="contact-item">
+            <p class="contact-item__label">Email</p>
+            <a class="contact-item__link" href="mailto:catheuxui@gmail.com">
+              catheuxui@gmail.com
+            </a>
+          </div>
+
+          <div class="contact-item">
+            <p class="contact-item__label">LinkedIn</p>
+            <a
+              class="contact-item__link"
+              href="https://www.linkedin.com/in/catherz"
+              target="_blank"
+              rel="noreferrer"
+            >
+              www.linkedin.com/in/catherz
+            </a>
+          </div>
+
+          <div class="contact-item">
+            <p class="contact-item__label">Curriculum</p>
+            <a
+              class="contact-item__link"
+              href="./CV%20-%20UX%20Lead%20Catherine%20Reyes.pdf"
+              download
+            >
+              Descargar CV
+            </a>
+          </div>
+        </address>
+      </div>
+    </footer>
+
+    <a class="back-to-top" href="#top" aria-label="Volver al inicio">
+      <svg
+        class="back-to-top__icon"
+        viewBox="0 0 24 24"
+        aria-hidden="true"
+        focusable="false"
+      >
+        <path d="M12 19V5" />
+        <path d="M5 12l7-7 7 7" />
+      </svg>
+    </a>
+
+    <script src="./js/main.js" defer></script>
+  </body>
+</html>

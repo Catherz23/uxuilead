@@ -1,0 +1,12 @@
+.container {
+  width: min(calc(100% - (var(--container-padding) + var(--container-padding))), var(--container-max-width));
+  margin-inline: auto;
+}
+
+.container--wide {
+  width: min(calc(100% - (var(--container-padding) + var(--container-padding))), 1314px);
+}
+
+.section {
+  padding-block: var(--space-20);
+}

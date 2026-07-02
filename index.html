@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio de Catherine Reyes, UX Lead especializada en estrategia de producto, research y design systems."
+    />
+    <title>Catherine Reyes | UX Lead</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Saltar al contenido</a>
+
+    <header class="site-header" id="top">
+      <div class="container site-header__content">
+        <a class="brand" href="#" aria-label="Ir al inicio">
+          <img class="brand__mark" src="./landing%201/Logo.svg" alt="" aria-hidden="true" />
+          <span class="brand__name">Catherine Reyes</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Navegación principal">
+          <ul class="site-nav__list">
+            <li><a class="site-nav__link" href="#sobre-mi">Sobre mí</a></li>
+            <li><a class="site-nav__link" href="#capacidades">Capacidades</a></li>
+            <li><a class="site-nav__link" href="#proyectos">Proyectos</a></li>
+            <li><a class="site-nav__link" href="#trayectoria">Mi trayectoria</a></li>
+            <li><a class="site-nav__link" href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Abrir menú"
+          aria-controls="mobile-menu"
+          aria-expanded="false"
+        >
+          <svg
+            class="menu-toggle__icon"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <path d="M3 6H21" />
+            <path d="M3 12H21" />
+            <path d="M3 18H21" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="mobile-menu-overlay" data-menu-close></div>
+
+    <aside class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <div class="mobile-menu__header">
+        <span class="mobile-menu__title">Menú</span>
+        <button class="mobile-menu__close" type="button" aria-label="Cerrar menú" data-menu-close>
+          <svg
+            class="mobile-menu__close-icon"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <path d="M6 6L18 18" />
+            <path d="M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+
+      <nav class="mobile-menu__nav" aria-label="Navegación mobile">
+        <ul class="mobile-menu__list">
+          <li><a class="mobile-menu__link" href="#sobre-mi">Sobre mí</a></li>
+          <li><a class="mobile-menu__link" href="#capacidades">Capacidades</a></li>
+          <li><a class="mobile-menu__link" href="#proyectos">Proyectos</a></li>
+          <li><a class="mobile-menu__link" href="#trayectoria">Mi trayectoria</a></li>
+          <li><a class="mobile-menu__link" href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main id="main-content">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero__content">
+          <p class="badge badge--hero">
+            <span class="badge__dot" aria-hidden="true"></span>
+            UX Lead | Product strategy
+          </p>
+
+          <div class="hero__text">
+            <h1 class="hero__title" id="hero-title">
+              Pensando sistemas, diseñando productos y liderando cambios
+            </h1>
+            <p class="hero__description">
+              Transformando desafíos complejos en resultados con impacto.
+            </p>
+          </div>
+
+          <div class="hero__actions" aria-label="Acciones principales">
+            <a class="button button--primary" href="#proyectos">Ver proyectos</a>
+            <a class="button button--secondary" href="#contacto">Conectemos</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="sobre-mi" aria-labelledby="about-title">
+        <div class="container about__grid">
+          <div class="about__content">
+            <div class="about__intro">
+              <h2 class="about__title" id="about-title">Catherine Reyes</h2>
+              <p class="about__description">
+                UX Lead con experiencia liderando equipos, impulsando estrategias de experiencia
+                y desarrollando productos digitales. Mi trabajo combina research, métricas,
+                design systems y colaboración interdisciplinaria para generar impacto medible
+                en usuarios y negocio.
+              </p>
+            </div>
+
+            <dl class="stats" aria-label="Resumen de experiencia">
+              <div class="stat">
+                <dt class="stat__value">6+</dt>
+                <dd class="stat__label">Años experiencia.</dd>
+              </div>
+              <div class="stat">
+                <dt class="stat__value">2+</dt>
+                <dd class="stat__label">Años liderando</dd>
+              </div>
+              <div class="stat">
+                <dt class="stat__value">3</dt>
+                <dd class="stat__label">Industrias</dd>
+              </div>
+            </dl>
+
+            <div class="about__highlights">
+              <p class="highlight-box">
+                Trabajo desde una mirada sistémica, comprendiendo cómo usuarios, negocio y
+                tecnología se conectan para transformar la complejidad en soluciones claras,
+                escalables y sostenibles.
+              </p>
+              <p class="highlight-box">
+                Impulso la colaboración entre disciplinas, alineando objetivos, necesidades y
+                expectativas para transformar la estrategia en resultados concretos.
+              </p>
+            </div>
+          </div>
+
+          <img
+            class="about__image"
+            src="./landing%201/me_photo.png"
+            alt="Retrato profesional de Catherine Reyes"
+          />
+        </div>
+      </section>
+
+      <section class="capabilities" id="capacidades" aria-label="Capacidades">
+        <div class="container capabilities__grid">
+          <article class="capability-item">
+            <span class="capability-item__icon" aria-hidden="true">
+              <img src="./landing%201/RESERACH.svg" alt="" />
+            </span>
+            <h3 class="capability-item__title">Research &amp; Insights</h3>
+            <p class="capability-item__description">
+              Tomo decisiones en base a la investigación rigurosa con los usuarios, el análisis
+              de datos y la validación continua de las hipótesis.
+            </p>
+          </article>
+
+          <article class="capability-item">
+            <span class="capability-item__icon" aria-hidden="true">
+              <img src="./landing%201/DESIGN.svg" alt="" />
+            </span>
+            <h3 class="capability-item__title">Design Systems</h3>
+            <p class="capability-item__description">
+              Diseño sistemas escalables que impulsan la consistencia, mejoran la colaboración
+              y aceleran la evolución del producto.
+            </p>
+          </article>
+
+          <article class="capability-item">
+            <span class="capability-item__icon" aria-hidden="true">
+              <img src="./landing%201/INPROVEMENT.svg" alt="" />
+            </span>
+            <h3 class="capability-item__title">Continuous Improvement</h3>
+            <p class="capability-item__description">
+              Integro la medición y la iteración en los procesos para optimizar los resultados
+              y fomentar una cultura de aprendizaje.
+            </p>
+          </article>
+
+          <article class="capability-item">
+            <span class="capability-item__icon" aria-hidden="true">
+              <img src="./landing%201/STRATEGY.svg" alt="" />
+            </span>
+            <h3 class="capability-item__title">Product Strategy</h3>
+            <p class="capability-item__description">
+              Alineo mis objetivos con las necesidades de los usuarios para crear planes
+              estratégicos que impulsen el crecimiento sostenible y una ventaja competitiva.
+            </p>
+          </article>
+
+          <article class="capability-item">
+            <span class="capability-item__icon" aria-hidden="true">
+              <img src="./landing%201/LEAD.svg" alt="" />
+            </span>
+            <h3 class="capability-item__title">Team Leadership</h3>
+            <p class="capability-item__description">
+              Impulso equipos multifuncionales mediante una comunicación clara, mentoría y
+              marcos de trabajo que facilitan la colaboración y la toma de decisiones.
+            </p>
+          </article>
+
+          <article class="capability-item">
+            <span class="capability-item__icon" aria-hidden="true">
+              <img src="./landing%201/CUSTOMER.svg" alt="" />
+            </span>
+            <h3 class="capability-item__title">Customer Experience</h3>
+            <p class="capability-item__description">
+              Comprendo las necesidades y expectativas de los usuarios para identificar
+              oportunidades de mejora y fortalecer la relación entre personas y producto.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="projects" id="proyectos" aria-labelledby="projects-title">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title" id="projects-title">Casos destacados</h2>
+            <a
+              class="section-link"
+              href="https://www.behance.net/catherireyesz"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Ver más proyectos en Behance"
+            >
+              Más proyectos
+            </a>
+          </div>
+        </div>
+
+        <div class="container container--wide">
+          <div class="projects__grid">
+            <article>
+              <a
+                class="project-card"
+                href="./redisenio-bds-empresas.html"
+                aria-label="Ver caso Rediseño - BDS Empresas"
+              >
+                <img
+                  class="project-card__image"
+                  src="./landing%201/case%201.png"
+                  alt="Vista de una plataforma bancaria rediseñada"
+                />
+                <div class="project-card__body">
+                  <p class="project-card__eyebrow">Rediseño - BDS Empresas</p>
+                  <h3 class="project-card__title">Transformando la experiencia</h3>
+                  <p class="project-card__description">
+                    Lideré la evolución y rediseño de una plataforma de banca digital,
+                    permitiendo alinear necesidades de negocio, usuarios y tecnología en
+                    un producto más consistente y escalable.
+                  </p>
+                  <ul class="tag-list" aria-label="Categorías del proyecto">
+                    <li><span class="tag tag--primary">Research</span></li>
+                    <li><span class="tag tag--secondary">Estrategia UX</span></li>
+                    <li><span class="tag tag--light">Usabilidad</span></li>
+                    <li><span class="tag tag--secondary">Design</span></li>
+                  </ul>
+                </div>
+              </a>
+            </article>
+
+            <article>
+              <a
+                class="project-card"
+                href="./nps-mejora-continua.html"
+                aria-label="Ver caso NPS y mejora continua"
+              >
+                <img
+                  class="project-card__image"
+                  src="./landing%201/case%202.png"
+                  alt="Interfaz de encuesta NPS dentro de una plataforma bancaria"
+                />
+                <div class="project-card__body">
+                  <p class="project-card__eyebrow">NPS y mejora continua</p>
+                  <h3 class="project-card__title">De la medición a la acción</h3>
+                  <p class="project-card__description">
+                    La combinación de métricas, evidencia y trabajo conjunto con negocio
+                    permitió fortalecer la toma de decisiones y consolidar una cultura de
+                    mejora continua.
+                  </p>
+                  <ul class="tag-list" aria-label="Categorías del proyecto">
+                    <li><span class="tag tag--primary">Research</span></li>
+                    <li><span class="tag tag--secondary">UX Metrics</span></li>
+                    <li><span class="tag tag--light">Analytics</span></li>
+                  </ul>
+                </div>
+              </a>
+            </article>
+
+            <article>
+              <a
+                class="project-card"
+                href="./design-system-web.html"
+                aria-label="Ver caso Design System Web"
+              >
+                <img
+                  class="project-card__image"
+                  src="./landing%201/case%203.png"
+                  alt="Archivo de Design System con múltiples pantallas de documentación"
+                />
+                <div class="project-card__body">
+                  <p class="project-card__eyebrow">Design System Web</p>
+                  <h3 class="project-card__title">Bases para escalar</h3>
+                  <p class="project-card__description">
+                    Impulsé la evolución del Design System de la plataforma, promoviendo
+                    consistencia visual, eficiencia operativa y mejores prácticas de
+                    colaboración entre diseño y desarrollo.
+                  </p>
+                  <ul class="tag-list" aria-label="Categorías del proyecto">
+                    <li><span class="tag tag--primary">DesignOps</span></li>
+                    <li><span class="tag tag--light">User Testing</span></li>
+                    <li><span class="tag tag--secondary">Design</span></li>
+                  </ul>
+                </div>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="approach" id="trayectoria" aria-labelledby="approach-title">
+        <div class="container approach__grid">
+          <div class="approach__content">
+            <h2 class="approach__title" id="approach-title">Mi enfoque de trabajo</h2>
+            <div class="approach__text">
+              <p>
+                Trabajo desde una mirada sistémica que conecta usuarios, negocio y tecnología.  
+            </p>
+            <p>
+                Me interesa comprender los problemas en profundidad, identificar patrones y
+                generar alineación entre las distintas perspectivas involucradas.  
+            </p>
+            <p> 
+                Creo que los mejores resultados surgen de la colaboración continua, la
+                validación constante y la capacidad de transformar la complejidad en decisiones
+                claras, experiencias consistentes y productos sostenibles en el tiempo.
+              </p>
+             
+            </div>
+          </div>
+
+          <div class="timeline-card" aria-label="Trayectoria profesional">
+            <ol class="timeline">
+              <li class="timeline__item timeline__item--current">
+                <span class="timeline__marker" aria-hidden="true"></span>
+                <div>
+                  <h3 class="timeline__role">UX Lead - Banco del Sol</h3>
+                  <p class="timeline__period">2024 - Actualidad</p>
+                </div>
+              </li>
+              <li class="timeline__item">
+                <span class="timeline__marker" aria-hidden="true"></span>
+                <div>
+                  <h3 class="timeline__role">UX/UI Designer - Banco del Sol</h3>
+                  <p class="timeline__period">2023 - 2024</p>
+                </div>
+              </li>
+              <li class="timeline__item">
+                <span class="timeline__marker" aria-hidden="true"></span>
+                <div>
+                  <h3 class="timeline__role">UX/UI Designer - Red Link</h3>
+                  <p class="timeline__period">2022 - 2023</p>
+                </div>
+              </li>
+              <li class="timeline__item">
+                <span class="timeline__marker" aria-hidden="true"></span>
+                <div>
+                  <h3 class="timeline__role">UX/UI Designer - AlegraMED</h3>
+                  <p class="timeline__period">2021 - 2022</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="quote-section" aria-label="Principio de trabajo">
+        <div class="container quote-section__content">
+          <p class="quote-section__text">
+            La <strong>experiencia de usuario</strong> no termina con el diseño. Acompaño cada
+            iniciativa desde la <strong>comprensión del problema</strong> hasta su puesta en
+            <strong>producción y evolución posterior.</strong>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contacto" aria-labelledby="footer-title">
+      <div class="container site-footer__content">
+        <div class="site-footer__intro">
+          <h2 class="site-footer__title" id="footer-title">¿Hablamos?</h2>
+          <p class="site-footer__description">
+            Siempre me interesa conversar sobre experiencia de usuario, liderazgo, productos
+            digitales y oportunidades de colaboración.
+          </p>
+        </div>
+
+        <address class="contact-grid">
+          <div class="contact-item">
+            <p class="contact-item__label">Email</p>
+            <a class="contact-item__link" href="mailto:catheuxui@gmail.com">
+              catheuxui@gmail.com
+            </a>
+          </div>
+
+          <div class="contact-item">
+            <p class="contact-item__label">LinkedIn</p>
+            <a
+              class="contact-item__link"
+              href="https://www.linkedin.com/in/catherz"
+              target="_blank"
+              rel="noreferrer"
+            >
+              www.linkedin.com/in/catherz
+            </a>
+          </div>
+
+          <div class="contact-item">
+            <p class="contact-item__label">Curriculum</p>
+            <a
+              class="contact-item__link"
+              href="./CV%20-%20UX%20Lead%20Catherine%20Reyes.pdf"
+              download
+            >
+              Descargar CV
+            </a>
+          </div>
+        </address>
+      </div>
+    </footer>
+
+    <a class="back-to-top" href="#top" aria-label="Volver al inicio">
+      <svg
+        class="back-to-top__icon"
+        viewBox="0 0 24 24"
+        aria-hidden="true"
+        focusable="false"
+      >
+        <path d="M12 19V5" />
+        <path d="M5 12l7-7 7 7" />
+      </svg>
+    </a>
+
+    <script src="./js/main.js" defer></script>
+  </body>
+</html>
